@@ -1235,6 +1235,13 @@ button { font-family: inherit; }
   margin-bottom: 0;
 }
 
+.about-body .inline-link {
+  color: var(--navy);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
 .about-list {
   margin: 0;
   padding-left: 1.25rem;
